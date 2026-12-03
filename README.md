@@ -4,7 +4,7 @@
 
 This is a comprehensive deep learning application that demonstrates multiple AI capabilities including computer vision, natural language processing, and generative AI. The project is designed to showcase advanced technical skills and practical implementation for final year students.
 
-**Live Demo**: [AI Content Analyzer Web Application](https://jatingoyal14.github.io/SmartContentAnalyzer-Generator/)
+**Live Demo**: [AI Content Analyzer Web Application](https://jatingoyal.me/SmartContentAnalyzer-Generator/)
 
 ### 🚀 Key Features
 
